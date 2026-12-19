@@ -3,7 +3,7 @@
 Summary:	A program for performing checks against RBL-style blacklists
 Name:		rblcheck
 Version:	1.5
-Release:	16
+Release:	17
 License:	GPL
 Group:		Networking/Other
 URL:		https://rblcheck.sourceforge.net/
@@ -41,10 +41,10 @@ address from e-mail header. See %{_bindir}/origip-* and the documentation
 %prep
 
 %setup -q -n %{name}-%{version}
-%patch1 -p1 -b .texttweak
-%patch2 -p0 -b .txt
-%patch3 -p0 -b .names
-%patch4 -p1 -b .res_query
+%patch 1 -p1 -b .texttweak
+%patch 2 -p0 -b .txt
+%patch 3 -p0 -b .names
+%patch 4 -p1 -b .res_query
 
 cp %{SOURCE1} .
 
